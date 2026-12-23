@@ -8,7 +8,10 @@ Landing de una campaña de ropa casual: tres productos estrella, descuentos por 
 
 | Archivo | Para qué sirve |
 |---|---|
-| `index.html` | La página completa: textos, estilos e ilustraciones |
+| `index.html` | Los textos y la estructura de la página |
+| `estilos.css` | Colores, tipografía y adaptación a celular |
+| `lista.js` | Lista de compra, mensaje de WhatsApp y aviso de fechas |
+| `img/` | Ilustraciones de las prendas |
 | `fonts/` | Poppins e Inter, con sus licencias |
 | `CLAUDE.md` | Reglas de marca y de contenido para trabajar con Claude Code |
 | `.vercelignore` | Evita publicar la documentación junto con la página |
