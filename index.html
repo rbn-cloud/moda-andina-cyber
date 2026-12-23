@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cyber Moda Andina: 3 días para renovar tu clóset</title>
+<meta name="description" content="Del 7 al 9 de diciembre: vestidos con 40 %, jeans y polos con 30 %. Separa tu talla por WhatsApp. Proyecto de curso con una empresa ficticia.">
+<meta property="og:title" content="Cyber Moda Andina: 3 días para renovar tu clóset">
+<meta property="og:description" content="Vestidos con 40 %, jeans y polos con 30 %. Separa tu talla por WhatsApp.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#E9DCC9">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%232F5D50'/%3E%3Cpath d='M16 13v-2a3 3 0 1 0-3-3M16 13 5 22h22z' fill='none' stroke='%23E9DCC9' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/poppins-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Poppins;font-weight:600;font-display:swap;src:url(fonts/poppins-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:Inter;font-weight:400;font-display:swap;src:url(fonts/inter-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Inter;font-weight:600;font-display:swap;src:url(fonts/inter-latin-600-normal.woff2) format("woff2")}
+
+:root{
+  --verde:#2F5D50; --verde-hondo:#234840; --arena:#E9DCC9; --terracota:#C4622D; --negro:#1A1A1A;
+  --margen:clamp(20px,5vw,72px);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--arena);color:var(--negro);font:400 1.0625rem/1.55 Inter,system-ui,sans-serif}
+h1,h2,h3,p,ul,ol,dl,dd{margin:0;padding:0}
+ul,ol{list-style:none}
+h1,h2,h3,.marca,.cifra{font-family:Poppins,system-ui,sans-serif;font-weight:600}
+h2{font-size:clamp(1.75rem,3.6vw,2.75rem);line-height:1.12;letter-spacing:-.02em;text-wrap:balance}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--negro);outline-offset:3px}
+.verde :focus-visible{outline-color:#fff}
+
+.aviso{background:var(--negro);color:#fff;font-size:.875rem;padding:8px var(--margen);text-align:center}
+header{display:flex;align-items:center;justify-content:space-between;padding:18px var(--margen)}
+.marca{font-size:1.375rem;letter-spacing:-.02em;text-decoration:none}
+header p{font-size:.9375rem}
+
+.boton{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:12px 22px;border-radius:6px;background:var(--verde);color:#fff;font-weight:600;line-height:1.25;text-decoration:none;transition:background-color .15s}
+.boton:hover{background:var(--verde-hondo)}
+.boton svg{width:22px;height:22px;flex:none}
+
+/* Portada */
+.portada{display:grid;gap:24px;padding:clamp(20px,3vw,40px) var(--margen) clamp(36px,4vw,56px)}
+h1{font-size:max(min(2.5rem,10.4vw),min(5.4vw,5rem));line-height:1;letter-spacing:-.035em;text-wrap:balance}
+h1 span{display:block;text-wrap:balance}
+.portada div{display:grid;gap:18px;justify-items:start;align-content:end}
+.portada div p{max-width:34ch}
+#estado{font-weight:600}
+#estado:empty{display:none}
+
+/* Perchero: cada prenda trae su tramo de barra y juntos forman una sola */
+.perchero{display:grid}
+.prenda{position:relative;display:grid;grid-template-columns:38% 1fr;gap:16px;padding:0 var(--margen) 32px}
+.prenda::before{content:"";position:absolute;inset:7px 0 auto;height:7px;background:var(--negro)}
+.colgador{position:relative;transform-origin:50% 10px;transition:transform .5s cubic-bezier(.3,1.6,.5,1)}
+.prenda:hover .colgador{transform:rotate(-2.5deg)}
+.colgador svg{display:block;width:100%;max-width:230px;margin:auto}
+.datos{display:grid;gap:4px;align-content:center;justify-items:start;padding-top:40px}
+.datos h3{font-size:1.375rem;line-height:1.2}
+.antes{font-size:1rem}
+.cifra{letter-spacing:-.03em;line-height:1}
+.datos .cifra{font-size:clamp(2rem,3vw,2.75rem);white-space:nowrap}
+.datos .boton{margin-top:14px;padding-inline:clamp(12px,4vw,22px);white-space:nowrap}
+
+/* Descuentos */
+.verde{background:var(--verde);color:#fff}
+.descuentos{padding:clamp(56px,8vw,104px) var(--margen);display:grid;gap:clamp(28px,5vw,72px)}
+.descuentos p{margin-top:16px;max-width:36ch}
+.descuentos dl>div{display:flex;align-items:baseline;justify-content:space-between;gap:20px;border-top:1px solid rgba(255,255,255,.35);padding:14px 0}
+.descuentos dl>div:last-child{border-bottom:1px solid rgba(255,255,255,.35)}
+.descuentos dt{font-size:1.25rem}
+.descuentos dt small{display:block;font-size:.9375rem;color:var(--arena)}
+.descuentos .cifra{font-size:clamp(2.25rem,5vw,4rem);white-space:nowrap}
+
+/* Pasos y tiendas */
+.blanco{background:#fff}
+.pasos{padding:clamp(56px,8vw,104px) var(--margen)}
+.pasos ol{counter-reset:p;display:grid;gap:28px;margin:36px 0 32px}
+.pasos li{counter-increment:p;display:grid;grid-template-columns:2.5rem 1fr;align-items:baseline}
+.pasos li::before{content:counter(p);font:600 1.75rem/1 Poppins,sans-serif;color:var(--terracota)}
+.pasos h3{font-size:1.25rem;line-height:1.3;margin-bottom:4px}
+.razones{display:grid;gap:36px;padding:clamp(56px,8vw,96px) var(--margen)}
+.razones h2{font-size:clamp(1.5rem,2.4vw,2rem);margin-bottom:10px}
+.razones p{max-width:38ch}
+
+.condiciones{background:#fff;padding:40px var(--margen) 48px;font-size:.9375rem}
+.condiciones h2{font-size:1.125rem;letter-spacing:0;margin-bottom:12px}
+.condiciones li{padding-left:18px;position:relative;max-width:78ch}
+.condiciones li+li{margin-top:6px}
+.condiciones li::before{content:"";position:absolute;left:0;top:.65em;width:6px;height:6px;background:var(--verde)}
+footer{background:var(--negro);color:#fff;padding:32px var(--margen);font-size:.9375rem}
+footer p{max-width:78ch}
+
+@media (min-width:1200px){
+  .portada{grid-template-columns:minmax(0,1.9fr) minmax(300px,1fr);gap:48px;align-items:end}
+  .perchero{grid-template-columns:repeat(3,1fr)}
+  .prenda{padding:0 0 48px;grid-template-columns:50% 1fr;gap:12px}
+  .prenda:first-child{padding-left:calc(var(--margen) - 24px)}
+  .prenda:last-child{padding-right:calc(var(--margen) - 24px)}
+  .descuentos{grid-template-columns:1fr 1.3fr}
+  .pasos ol{grid-template-columns:repeat(3,1fr);gap:40px}
+  .razones{grid-template-columns:repeat(3,1fr);gap:56px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *{transition:none!important}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="wa" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 20l1.2-4A8.2 8.2 0 1 1 8.3 19zM9 10h6M9 13.5h4"/></symbol>
+</svg>
+
+<p class="aviso">Proyecto de curso. Moda Andina es una empresa ficticia: aquí no se realizan ventas.</p>
+
+<header>
+  <a class="marca" href="#inicio">Moda Andina</a>
+  <p>Hecho en Perú</p>
+</header>
+
+<main id="inicio">
+  <section class="portada">
+    <h1><span>Cyber Moda Andina:</span> <span>3 días para renovar tu clóset</span></h1>
+    <div>
+      <p>Del lunes 7 al miércoles 9 de diciembre, hasta las 11:59 pm. En modaandina.pe y en nuestras 6 tiendas.</p>
+      <p id="estado"></p>
+      <a class="boton" href="https://wa.me/51987654321?text=Hola%2C%20vi%20el%20Cyber%20Moda%20Andina%20y%20quiero%20consultar%20por%20mi%20talla."><svg aria-hidden="true"><use href="#wa"/></svg>Escríbenos por WhatsApp</a>
+    </div>
+  </section>
+
+  <ul class="perchero" aria-label="Productos estrella">
+    <li class="prenda">
+      <div class="colgador">
+        <svg viewBox="0 0 220 324" role="img" aria-label="Ilustración de un polo básico color terracota">
+          <g fill="none" stroke="#1A1A1A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M110 50V38c0-7 13-9 13-22a13 13 0 0 0-26 0"/><path d="M50 82l60-32 60 32"/></g>
+          <path fill="#C4622D" d="M80 64c10 17 50 17 60 0l28 9c11 4 17 12 21 22l21 48-33 14-11-25v132q-56 8-112 0V132l-11 25-33-14 21-48c4-10 10-18 21-22z"/>
+          <g fill="none" stroke="#1A1A1A" stroke-opacity=".45" stroke-width="2" stroke-linecap="round"><path d="M72 67c13 25 63 25 76 0M54 132c0-14-1-24-5-34M166 132c0-14 1-24 5-34M54 254q56 8 112 0M15 134l32 14M205 134l-32 14M78 236c6-20 6-40 2-62M140 226c-6-16-6-30-3-44"/></g>
+        </svg>
+      </div>
+      <div class="datos">
+        <h3>Polo básico</h3>
+        <p class="antes">Antes <s>S/ 39.90</s></p>
+        <p class="cifra">S/ 27.90</p>
+        <a class="boton" aria-label="Separar mi talla de polo básico por WhatsApp" href="https://wa.me/51987654321?text=Hola%2C%20vi%20el%20polo%20b%C3%A1sico%20en%20el%20Cyber%20Moda%20Andina.%20%C2%BFTienen%20mi%20talla%3F">Separar mi talla</a>
+      </div>
+    </li>
+    <li class="prenda">
+      <div class="colgador">
+        <svg viewBox="0 0 220 324" role="img" aria-label="Ilustración de un vestido midi verde">
+          <g fill="none" stroke="#1A1A1A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M110 50V38c0-7 13-9 13-22a13 13 0 0 0-26 0"/><path d="M58 78l52-28 52 28"/></g>
+          <path fill="#2F5D50" d="M84 63l26 34 26-34 20 6c10 4 16 12 19 23l11 32-26 8-9-20-4 42c10 40 28 98 37 152q-74 18-148 0c9-54 27-112 37-152l-4-42-9 20-26-8 11-32c3-11 9-19 19-23z"/>
+          <g fill="none" stroke="#E9DCC9" stroke-opacity=".6" stroke-width="2" stroke-linecap="round"><path d="M77 65l33 42 33-42M73 146q37 6 74 0M72 156q38 6 76 0M88 170c-6 38-14 80-22 124M110 172v128M132 170c6 38 14 80 22 124M69 112c0-9-2-16-5-22M151 112c0-9 2-16 5-22"/></g>
+        </svg>
+      </div>
+      <div class="datos">
+        <h3>Vestido midi</h3>
+        <p class="antes">Antes <s>S/ 129.90</s></p>
+        <p class="cifra">S/ 77.90</p>
+        <a class="boton" aria-label="Separar mi talla de vestido midi por WhatsApp" href="https://wa.me/51987654321?text=Hola%2C%20vi%20el%20vestido%20midi%20en%20el%20Cyber%20Moda%20Andina.%20%C2%BFTienen%20mi%20talla%3F">Separar mi talla</a>
+      </div>
+    </li>
+    <li class="prenda">
+      <div class="colgador">
+        <svg viewBox="0 0 220 324" role="img" aria-label="Ilustración de un jean mom negro">
+          <path fill="none" stroke="#1A1A1A" stroke-width="4" stroke-linecap="round" d="M110 50V38c0-7 13-9 13-22a13 13 0 0 0-26 0M58 50h104"/>
+          <path fill="#1A1A1A" d="M70 62h80c3 24 12 42 15 68 5 48-3 118-9 180h-38l-6-152h-4l-6 152H64c-6-62-14-132-9-180 3-26 12-44 15-68z"/>
+          <path fill="#C4622D" d="M76 46h12v24H76zM132 46h12v24h-12z"/>
+          <g fill="none" stroke="#E9DCC9" stroke-opacity=".7" stroke-width="2" stroke-linecap="round"><path d="M68 78q42 5 84 0M110 81v76M110 118c8-2 11-10 11-37M64 98c14 4 22-4 25-18M156 98c-14 4-22-4-25-18M64 300h38M118 300h38"/><path stroke-dasharray="5 5" d="M61 130c-4 48 2 108 7 160M159 130c4 48-2 108-7 160"/></g>
+        </svg>
+      </div>
+      <div class="datos">
+        <h3>Jean mom</h3>
+        <p class="antes">Antes <s>S/ 129.90</s></p>
+        <p class="cifra">S/ 90.90</p>
+        <a class="boton" aria-label="Separar mi talla de jean mom por WhatsApp" href="https://wa.me/51987654321?text=Hola%2C%20vi%20el%20jean%20mom%20en%20el%20Cyber%20Moda%20Andina.%20%C2%BFTienen%20mi%20talla%3F">Separar mi talla</a>
+      </div>
+    </li>
+  </ul>
+
+  <section class="verde descuentos">
+    <div>
+      <h2>Toda la tienda tiene descuento</h2>
+      <p>Los vestidos llevan el más grande. El resto también baja.</p>
+    </div>
+    <dl>
+      <div><dt>Vestidos</dt><dd class="cifra">40 %</dd></div>
+      <div><dt>Jeans</dt><dd class="cifra">30 %</dd></div>
+      <div><dt>Polos</dt><dd class="cifra">30 %</dd></div>
+      <div><dt>Resto de categorías<small>Blusas, camisas, faldas, casacas, shorts y ropa deportiva</small></dt><dd class="cifra">20 %</dd></div>
+    </dl>
+  </section>
+
+  <section class="blanco pasos">
+    <h2>Separa tu talla por WhatsApp</h2>
+    <ol>
+      <li><div><h3>Elige tu prenda</h3><p>Mira los precios y decide qué va a tu clóset.</p></div></li>
+      <li><div><h3>Escríbenos tu talla</h3><p>Te atendemos de 9:00 a 21:00 en el 987&nbsp;654&nbsp;321.</p></div></li>
+      <li><div><h3>Confirma tu compra</h3><p>Te decimos si hay stock y coordinamos contigo el siguiente paso.</p></div></li>
+    </ol>
+    <a class="boton" href="https://wa.me/51987654321?text=Hola%2C%20quiero%20separar%20mi%20talla%20del%20Cyber%20Moda%20Andina."><svg aria-hidden="true"><use href="#wa"/></svg>Escríbenos por WhatsApp</a>
+  </section>
+
+  <section class="razones">
+    <div><h2>Envío gratis en Lima</h2><p>En compras desde S/ 149. A provincias enviamos con tarifa normal.</p></div>
+    <div><h2>Hecho en Perú</h2><p>El 80 % de nuestras telas viene de proveedores peruanos.</p></div>
+    <div><h2>6 tiendas</h2><p>Lima Centro, San Isidro, Surco, Trujillo, Arequipa y Piura.</p></div>
+  </section>
+
+  <section class="condiciones">
+    <h2>Condiciones</h2>
+    <ul>
+      <li>Precios válidos del 7 al 9 de diciembre de 2026 o hasta agotar stock.</li>
+      <li>Cambios y devoluciones de compras en campaña: hasta 15 días calendario, con boleta, prenda sin uso y con etiquetas.</li>
+      <li>No se acumula con otras promociones.</li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  <p>Página creada como ejercicio del curso de Claude de Datux Perú. La empresa, los productos y los precios son inventados.</p>
+</footer>
+
+<script>
+// Estado de la campaña según la hora de Lima (UTC-5).
+(function () {
+  var inicio = new Date('2026-12-07T00:00:00-05:00');
+  var cierre = new Date('2026-12-10T00:00:00-05:00');
+  var estado = document.getElementById('estado');
+
+  function falta(ms) {
+    var min = Math.max(1, Math.ceil(ms / 60000));
+    var d = Math.floor(min / 1440), h = Math.floor(min % 1440 / 60), m = min % 60;
+    return (d ? d + ' d ' : '') + (d || h ? h + ' h ' : '') + m + ' min';
+  }
+  function actualizar() {
+    var ahora = new Date();
+    estado.textContent =
+      ahora < inicio ? 'Empieza en ' + falta(inicio - ahora) + '.' :
+      ahora < cierre ? 'Termina en ' + falta(cierre - ahora) + '.' :
+      'Esta edición ya terminó. Escríbenos y te avisamos del próximo Cyber.';
+  }
+  actualizar();
+  setInterval(actualizar, 30000);
+})();
+</script>
+</body>
+</html>
